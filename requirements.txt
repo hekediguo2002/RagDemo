@@ -1,0 +1,8 @@
+faiss-cpu
+langchain
+langchain-community
+langchain-ollama
+openai
+pymupdf
+markitdown
+paddleocr
